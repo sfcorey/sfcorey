@@ -114,3 +114,4 @@ The objective is to demonstrate not only how these methodologies work, but why t
 ## Professional Links
 
 - [GitHub](https://github.com/sfcorey)
+- [Linkedin](https://www.linkedin.com/in/seancorey-dev)
